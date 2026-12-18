@@ -9,14 +9,20 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.120.1",
+    "canvas-confetti": "^1.9.4",
+    "framer-motion": "^15.0.3",
+    "howler": "^2.2.4",
     "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@tailwindcss/turbopack": "4.3.3",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@tailwindcss/turbopack": "^4.3.5",
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
-    "tailwindcss": "4.3.3"
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5"
   }
 }
