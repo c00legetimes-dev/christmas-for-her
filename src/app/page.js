@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import Scenery from "@/components/Scenery";
 import Snow from "@/components/Snow";
 import GiftIntro from "@/components/GiftIntro";
 import StorySlides from "@/components/StorySlides";
@@ -22,9 +23,10 @@ export default function Home() {
       className="relative min-h-screen overflow-hidden text-white"
       style={{
         background:
-          "linear-gradient(to bottom, #1a0b1f 0%, #3b0d1f 50%, #7a1426 100%)",
+          "linear-gradient(to bottom, #12082a 0%, #3b0d1f 55%, #7a1426 100%)",
       }}
     >
+      <Scenery />
       <Snow />
 
       {stage !== "intro" && (

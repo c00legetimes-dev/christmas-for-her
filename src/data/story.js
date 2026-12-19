@@ -11,8 +11,8 @@ export const slides = [
   },
   {
     type: "photo",
-    image: "Shraddha.jpg",
-    caption: "The only photo I have of you. Yes, I'm that bad at collecting evidence.",
+    image: "Shraddha.jpeg",
+    caption: "The only photo I have of you. Taken from you Whatsapp. I was too shy to ask for a photo back then. 😅",
   },
   {
     type: "text",
