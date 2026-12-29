@@ -2,24 +2,32 @@ import { Howl } from "howler";
 import { getImageUrl } from "@/lib/supabase";
 
 let sound;
+let currentFile;
 
-export function startMusic() {
+export function startMusic(file = "music.mp3") {
+  // if a different track is requested, stop the old one first
+  if (sound && currentFile !== file) {
+    sound.stop();
+    sound.unload();
+    sound = null;
+  }
+
   if (!sound) {
-    const url = getImageUrl("music.mp3");
-    console.log("Music URL:", url);
+    currentFile = file;
+    const url = getImageUrl(file);
     sound = new Howl({
       src: [url],
-      format: ["mp3"],
+      format: [file.split(".").pop().toLowerCase()],
       loop: true,
       volume: 0.4,
       html5: true,
-      onloaderror: (id, err) => console.error("Music load error:", err),
-      onplayerror: (id, err) => {
-        console.error("Music play error:", err);
+      onloaderror: (id, err) => console.error("Music load error:", file, err),
+      onplayerror: () => {
         sound.once("unlock", () => sound.play());
       },
     });
   }
+
   if (!sound.playing()) sound.play();
 }
 

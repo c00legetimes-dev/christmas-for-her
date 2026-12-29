@@ -119,7 +119,7 @@ export default function NewYear() {
         actxRef.current.resume && actxRef.current.resume();
       }
     } catch (e) {}
-    startMusic();
+      startMusic("music2.mp3");
     setStage("run");
   };
 
